@@ -11,7 +11,7 @@ The example estimates three degradation parameters (m_PE, m_NE, LII) of 23 LFP/g
 ## Quick start
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/REIL-UConn/PIML-Health-Diagnostics-Prognostics-Tutorial
 cd PIML-Health-Diagnostics-Prognostics-Tutorial
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
